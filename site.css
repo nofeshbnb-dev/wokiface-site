@@ -191,12 +191,12 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 
 }
 
 /* places */
-.places { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: pl; }
+.places { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: pl; }
 .places li { background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); padding: 26px 28px 28px; position: relative; counter-increment: pl; transition: transform .25s ease, box-shadow .25s ease, border-color .25s; }
 .places li:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: transparent; }
 .places li::before { content: counter(pl, decimal-leading-zero); display: inline-block; font-size: .78rem; font-weight: 800; color: var(--blue); background: var(--blue-50); padding: 3px 10px; border-radius: 999px; margin-bottom: 16px; font-variant-numeric: tabular-nums; }
 .places h3 { font-size: 1.12rem; margin-bottom: 8px; }
 .places p { position: relative; padding-inline-start: 24px; font-size: .97rem; }
 .places p::before { content: ""; position: absolute; inset-inline-start: 0; top: .28em; width: 16px; height: 16px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A45F5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") center / contain no-repeat; }
-@media (max-width: 1000px) { .places { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1100px) { .places { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .places { grid-template-columns: 1fr; } }
